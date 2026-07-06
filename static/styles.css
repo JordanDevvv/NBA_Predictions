@@ -1,0 +1,14 @@
+.search-box {
+    width: 100%;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.search-box input {
+    width: 300px;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+}
+
+
